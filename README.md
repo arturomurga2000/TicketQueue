@@ -1,72 +1,96 @@
-# TicketQueue
+# TicketQueue — Event Ticketing Web Application
 
-## Getting Started with Create React App
+A collaborative web application designed to simulate event browsing, ticket selection, and purchasing.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Developed as part of COSC 4353 — Software Design at the University of Houston.
 
-## Available Scripts
+## Project Overview
 
-In the project directory, you can run:
+TicketQueue provides a web-based platform for browsing events and completing a simulated ticket-purchasing process. The project demonstrates collaborative software development, frontend design, and backend integration.
 
-### `npm start`
+## Technologies
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React
+- JavaScript
+- HTML
+- CSS
+- Node.js
+- Express.js
+- Git and GitHub
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Application Features
 
-### `npm test`
+- Event browsing and search
+- Event details and ticket selection
+- Shopping cart
+- Simulated checkout and payment
+- User authentication
+- Queue management
+- Administrative functionality
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## My Contributions
 
-### `npm run build`
+My primary responsibility was developing the storefront and ticket-purchasing experience.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Developed the storefront interface and event cards.
+- Implemented event browsing and search functionality.
+- Developed event details and ticket-selection interfaces.
+- Contributed to the simulated purchasing workflow.
+- Improved interface styling and resolved frontend bugs.
+- Collaborated with teammates using Git branches and pull requests.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Repository Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Directory | Description |
+|---|---|
+| `src/` | React frontend source code |
+| `public/` | Public application assets |
+| `backend/` | Backend server and application logic |
 
-### `npm run eject`
+## Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Node.js
+- npm
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Frontend Setup
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Clone the repository:
 
-## Learn More
+```bash
+git clone https://github.com/arturomurga2000/TicketQueue.git
+cd TicketQueue
+npm install
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Open http://localhost:3000 in your browser.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Additional Commands
 
-### Code Splitting
+```bash
+npm test
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Additional backend configuration may be required for full application functionality.
 
-### Analyzing the Bundle Size
+## Team and Attribution
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This project was developed collaboratively by:
 
-### Making a Progressive Web App
+- Tiffani Tice
+- Alexander Cantarero
+- Arturo Murga Jr.
+- Harpreet Kaur Goraya
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+[Original Team Repository](https://github.com/Toofie2/TicketQueue)
 
-### Advanced Configuration
+This fork is maintained for professional portfolio purposes and highlights my individual contributions to the original team project.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Contact
 
-### Deployment
+Arturo Murga Jr.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[LinkedIn](https://www.linkedin.com/in/arturo-murga)
